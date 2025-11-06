@@ -1,0 +1,292 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seni Çok Seviyorum Melikem 💖</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+            color: #ff1493;
+        }
+
+        h1 {
+            margin: 20px 10px;
+            text-align: center;
+            font-size: 2.5em;
+            color: #fff;
+            text-shadow: 0 0 20px #ff1493, 0 0 50px #ff69b4;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 20px #ff69b4, 0 0 40px #ff1493;
+            }
+
+            to {
+                text-shadow: 0 0 40px #ff69b4, 0 0 80px #ff1493;
+            }
+        }
+
+        .gallery {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            width: 100%;
+            max-width: 500px;
+            padding: 20px;
+            overflow-y: auto;
+            scroll-behavior: smooth;
+        }
+
+        .photo {
+            width: 100%;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 0 30px rgba(255,20,147,0.4);
+            background-color: #fff;
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+        }
+
+            .photo:hover {
+                transform: scale(1.02);
+                box-shadow: 0 0 40px rgba(255,105,180,0.7);
+            }
+
+            .photo img {
+                width: 100%;
+                height: auto;
+                display: block;
+                object-fit: cover;
+            }
+
+        #audioContainer {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 5;
+            text-align: center;
+            background: rgba(255,255,255,0.8);
+            border-radius: 15px;
+            padding: 10px;
+            box-shadow: 0 0 15px rgba(255,20,147,0.5);
+        }
+
+        #songTitle {
+            font-size: 1em;
+            font-weight: bold;
+            color: #ff1493;
+            margin-bottom: 5px;
+        }
+
+        audio {
+            width: 180px;
+            height: 28px;
+        }
+
+        .btn {
+            margin: 15px;
+            padding: 12px 25px;
+            font-size: 1.1em;
+            border: none;
+            border-radius: 30px;
+            background: linear-gradient(45deg, #ff69b4, #ff1493);
+            color: white;
+            cursor: pointer;
+            box-shadow: 0 0 20px rgba(255,105,180,0.6);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+            .btn:hover {
+                transform: scale(1.05);
+                box-shadow: 0 0 25px rgba(255,20,147,0.8);
+            }
+
+        .message {
+            background: rgba(255,255,255,0.9);
+            color: #ff1493;
+            padding: 20px;
+            border-radius: 20px;
+            font-size: 1.2em;
+            box-shadow: 0 0 15px rgba(255,105,180,0.5);
+            display: none;
+            margin: 10px;
+            text-align: center;
+            animation: fadeIn 0.8s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        #akrostis {
+            display: none;
+            white-space: pre-line;
+            text-align: left;
+        }
+
+        /* Kalpler */
+        .heart {
+            position: fixed;
+            width: 20px;
+            height: 20px;
+            background: linear-gradient(45deg, #ff69b4, #ff1493, #ff4500);
+            transform: rotate(45deg);
+            animation: floatUp 6s linear infinite;
+            opacity: 0.8;
+            z-index: 1;
+        }
+
+            .heart::before, .heart::after {
+                content: '';
+                position: absolute;
+                width: 20px;
+                height: 20px;
+                background: inherit;
+                border-radius: 50%;
+            }
+
+            .heart::before {
+                top: -10px;
+                left: 0;
+            }
+
+            .heart::after {
+                left: 10px;
+                top: 0;
+            }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) rotate(45deg);
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(-110vh) rotate(45deg);
+                opacity: 0;
+            }
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2em;
+                margin: 10px;
+            }
+
+            #audioContainer {
+                right: 10px;
+                bottom: 10px;
+                padding: 6px;
+            }
+
+            audio {
+                width: 140px;
+            }
+
+            .btn {
+                font-size: 1em;
+                padding: 10px 18px;
+            }
+
+            .message {
+                font-size: 1.1em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>SENİ ÇOK SEVİYORUM MELİKEM 💖</h1>
+
+    <div class="gallery">
+        <div class="photo"><img src="Images/ogimelike.jpeg" alt="Fotoğraf 2"></div>
+        <div class="photo"><img src="Images/ogimelike2.jpeg" alt="Fotoğraf 2"></div>
+        <div class="photo"><img src="Images/ogimelike3.jpeg" alt="Fotoğraf 3"></div>
+
+        <button id="loveBtn" class="btn">💌 Aşk Mesajı</button>
+        <div id="loveMessage" class="message">
+            Seni her şeyden çok seviyorum sevgilim 💞
+        </div>
+
+        <button id="leftLoveBtn" class="btn">💬 Aşk Mesajı</button>
+        <div id="leftMessage" class="message">
+            Seninle olmak istediğim sadece iki an var:<br>
+            Şimdi ve sonsuza kadar.<br><br>
+            Seni seviyorum aşkım. 💖
+        </div>
+
+        <button id="melikemBox" class="btn">💖 MELİKEM 💖</button>
+        <div id="akrostis" class="message">
+            <b>M</b>asum gülüşünle başlar her sabahım 🌅<br>
+            <b>E</b>llerini tutmak huzurun tanımı sanki 💞<br>
+            <b>L</b>al olur dilim, seni gördüğümde 💫<br>
+            <b>I</b>şığım, umudum, kalbimin tek sahibi 💗<br>
+            <b>K</b>albim sadece seninle atar Melike’m 💋<br>
+            <b>E</b>bediyen sen, sonsuza kadar sen... 💖
+        </div>
+    </div>
+
+    <div id="audioContainer">
+        <div id="songTitle">🎵 Yalın - Sensiz Olmaz</div>
+        <audio id="bgMusic" autoplay loop controls>
+            <source src="Music/yalin_sensiz_olmaz.mp3" type="audio/mpeg">
+            Tarayıcınız audio elementini desteklemiyor.
+        </audio>
+    </div>
+
+    <script>
+        // Kalpler
+        function createHeart() {
+            const heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 8000);
+        }
+        setInterval(createHeart, 400);
+
+        // Butonlar
+        const loveBtn = document.getElementById("loveBtn");
+        const loveMessage = document.getElementById("loveMessage");
+        loveBtn.addEventListener("click", () => {
+            loveMessage.style.display = loveMessage.style.display === "block" ? "none" : "block";
+        });
+
+        const leftBtn = document.getElementById("leftLoveBtn");
+        const leftMsg = document.getElementById("leftMessage");
+        leftBtn.addEventListener("click", () => {
+            leftMsg.style.display = leftMsg.style.display === "block" ? "none" : "block";
+        });
+
+        const melikemBox = document.getElementById("melikemBox");
+        const akrostis = document.getElementById("akrostis");
+        melikemBox.addEventListener("click", () => {
+            akrostis.style.display = akrostis.style.display === "block" ? "none" : "block";
+        });
+    </script>
+</body>
+</html>
